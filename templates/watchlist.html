@@ -1,4 +1,24 @@
-{% extends "base.html" %} {% block head %} {% endblock %} {% block body %}
+{% extends "base.html" %} {% block head %}{% endblock %} {% block body %}
+<div class="date-bar">
+  <p>30 Nov 2026</p>
+</div>
+<div class="movies-shelf">
+  <div class="movie">
+    <img
+      class="movie-poster"
+      src="{{ url_for('static', filename='images/movies/The Human Centipede 2 2011.png') }}"
+      alt="The Human Centipede 2: Full Sequence (2011) poster"
+      loading="lazy"
+    />
+    <div class="movie-items">
+      <a class="movie-title" href=""
+        >The Human Centipede 2: Full Sequence (2011)</a
+      >
+      <p class="language"><strong>Language:</strong> Dutch</p>
+      <p class="rating">⭐⭐⭐⭐⭐</p>
+    </div>
+  </div>
+</div>
 <div class="date-bar">
   <p>09 Nov 2026</p>
 </div>
@@ -6,18 +26,22 @@
   <div class="movie">
     <img
       class="movie-poster"
-      src="{{ url_for('static', filename='images/movies/ramayana 2026.png')}}"
+      src="{{ url_for('static', filename='images/movies/ramayana 2026.png') }}"
+      alt="Ramayana Part 1 (2026) poster"
+      loading="lazy"
     />
     <div class="movie-items">
       <a class="movie-title" href="">Ramayana Part: 1 (2026)</a>
       <p class="language"><strong>Language:</strong> Malayalam</p>
-      <p class="rating">⭐⭐⭐⭐⭐</p>
+      <p class="rating">⭐⭐⭐</p>
     </div>
   </div>
   <div class="movie">
     <img
       class="movie-poster"
-      src="{{ url_for('static', filename='images/movies/jana gana mana (2022).jpg')}}"
+      src="{{ url_for('static', filename='images/movies/jana gana mana (2022).jpg') }}"
+      alt="Jana Gana Mana (2022) poster"
+      loading="lazy"
     />
     <div class="movie-items">
       <a class="movie-title" href="">Jana Gana Mana (2022)</a>
@@ -28,7 +52,9 @@
   <div class="movie">
     <img
       class="movie-poster"
-      src="{{ url_for('static', filename='images/movies/kishkindha kaandam 2024.jpg')}}"
+      src="{{ url_for('static', filename='images/movies/kishkindha kaandam 2024.jpg') }}"
+      alt="Kishkindha Kaandam (2024) poster"
+      loading="lazy"
     />
     <div class="movie-items">
       <a class="movie-title" href="">Kishkindha Kaandam (2024)</a>
@@ -44,7 +70,9 @@
   <div class="movie">
     <img
       class="movie-poster"
-      src="{{ url_for('static', filename='images/movies/thondimuthalum driksakshiyum 2017.jpg')}}"
+      src="{{ url_for('static', filename='images/movies/thondimuthalum driksakshiyum 2017.jpg') }}"
+      alt="Thondimuthalum Driksakshiyum (2017) poster"
+      loading="lazy"
     />
     <div class="movie-items">
       <a class="movie-title" href="">Thondimuthalum Driksakshiyum (2017)</a>
@@ -52,11 +80,12 @@
       <p class="rating">⭐⭐⭐⭐⭐</p>
     </div>
   </div>
-
   <div class="movie">
     <img
       class="movie-poster"
-      src="{{ url_for('static', filename='images/movies/forensic 2020.jpg')}}"
+      src="{{ url_for('static', filename='images/movies/forensic 2020.jpg') }}"
+      alt="Forensic (2020) poster"
+      loading="lazy"
     />
     <div class="movie-items">
       <a class="movie-title" href="">Forensic (2020)</a>
@@ -64,16 +93,17 @@
       <p class="rating">⭐⭐⭐</p>
     </div>
   </div>
-
   <div class="movie">
     <img
       class="movie-poster"
-      src="{{ url_for('static', filename='images/movies/malik 2021.jpg')}}"
+      src="{{ url_for('static', filename='images/movies/malik 2021.jpg') }}"
+      alt="Malik (2021) poster"
+      loading="lazy"
     />
     <div class="movie-items">
       <a class="movie-title" href="">Malik (2021)</a>
       <p class="language"><strong>Language:</strong> Malayalam</p>
-      <p class="rating">⭐⭐⭐⭐⭐</p>
+      <p class="rating">⭐⭐⭐⭐</p>
     </div>
   </div>
 </div>
@@ -84,7 +114,9 @@
   <div class="movie">
     <img
       class="movie-poster"
-      src="{{ url_for('static', filename='images/movies/maheshinte prathikaram 2016.jpg')}}"
+      src="{{ url_for('static', filename='images/movies/maheshinte prathikaram 2016.jpg') }}"
+      alt="Maheshinte Prathikaram (2016) poster"
+      loading="lazy"
     />
     <div class="movie-items">
       <a class="movie-title" href="">Maheshinte Prathikaram (2016)</a>
@@ -100,7 +132,9 @@
   <div class="movie">
     <img
       class="movie-poster"
-      src="{{ url_for('static', filename='images/movies/joseph 2018.jpg')}}"
+      src="{{ url_for('static', filename='images/movies/joseph 2018.jpg') }}"
+      alt="Joseph (2018) poster"
+      loading="lazy"
     />
     <div class="movie-items">
       <a class="movie-title" href="">Joseph (2018)</a>
@@ -108,11 +142,12 @@
       <p class="rating">⭐⭐⭐⭐⭐</p>
     </div>
   </div>
-
   <div class="movie">
     <img
       class="movie-poster"
-      src="{{ url_for('static', filename='images/movies/nayattu 2021.jpg')}}"
+      src="{{ url_for('static', filename='images/movies/nayattu 2021.jpg') }}"
+      alt="Nayattu (2021) poster"
+      loading="lazy"
     />
     <div class="movie-items">
       <a class="movie-title" href="">Nayattu (2021)</a>
@@ -128,7 +163,9 @@
   <div class="movie">
     <img
       class="movie-poster"
-      src="{{ url_for('static', filename='images/movies/memories 2013.jpg')}}"
+      src="{{ url_for('static', filename='images/movies/memories 2013.jpg') }}"
+      alt="Memories (2013) poster"
+      loading="lazy"
     />
     <div class="movie-items">
       <a class="movie-title" href="">Memories (2013)</a>
@@ -136,11 +173,12 @@
       <p class="rating">⭐⭐⭐⭐⭐</p>
     </div>
   </div>
-
   <div class="movie">
     <img
       class="movie-poster"
-      src="{{ url_for('static', filename='images/movies/anjaam pathira 2020.jpg')}}"
+      src="{{ url_for('static', filename='images/movies/anjaam pathira 2020.jpg') }}"
+      alt="Anjaam Pathira (2020) poster"
+      loading="lazy"
     />
     <div class="movie-items">
       <a class="movie-title" href="">Anjaam Pathira (2020)</a>
